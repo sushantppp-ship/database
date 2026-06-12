@@ -1,4 +1,4 @@
-CREATE TYPE department_type AS OBJECT(
+insCREATE TYPE department_type AS OBJECT(
     deptid NUMBER,
     deptname VARCHAR2(30)
 );
